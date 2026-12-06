@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DEVELOPMENT ONLY. The assessment backend runs on a LAN/emulator address over plain HTTP,
+  so cleartext traffic is allowed. A production build must use HTTPS and remove this.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
