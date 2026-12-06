@@ -1,6 +1,6 @@
 # Demo video script (3 to 5 minutes)
 
-> A ready-made 3:03 captioned and narrated recording of this exact flow is in `demo/pulse-demo-narrated.mp4` (not committed to git). The long countdowns are fast-forwarded 1.8x and labelled on screen. The script below is for recording your own, with voiceover.
+> A ready-made 3:03 captioned and narrated recording of this exact flow is in `demo/pulse-demo-narrated-v2.mp4` (not committed to git). The long countdowns are fast-forwarded 1.8x and labelled on screen. The script below is for recording your own, with voiceover.
 
 Show the phone (or emulator) screen and, if you can, the backend terminal beside it.
 
